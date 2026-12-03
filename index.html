@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101812">
+  <meta name="description" content="Toda la emoción del fútbol: resultados, próximos partidos y noticias.">
+  <title>Cancheros — El fútbol se vive aquí</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="wrap topbar">
+    <a class="brand" href="#" aria-label="Cancha, inicio">
+      <span class="brand-mark" aria-hidden="true">⚽</span>
+      CANCHEROS
+    </a>
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="#marcador">Marcador</a>
+      <a href="#partidos">Partidos</a>
+      <a href="#noticias">Noticias</a>
+    </nav>
+    <a class="live-link" href="#marcador"><span class="live-dot" aria-hidden="true"></span>En directo</a>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <span class="eyebrow">Pasión que nos une</span>
+        <h1 id="hero-title">El fútbol<br>se vive <span>aquí.</span></h1>
+        <p>La emoción del juego, los grandes momentos y todo lo que pasa dentro y fuera de la cancha.</p>
+        <div class="hero-actions">
+          <a class="button" href="#partidos">Ver próximos partidos <span aria-hidden="true">&nbsp;→</span></a>
+          <a class="button secondary" href="#marcador">Último resultado</a>
+        </div>
+      </div>
+      <div class="hero-ball" aria-hidden="true">⚽</div>
+    </section>
+
+    <section class="section" id="marcador" aria-labelledby="score-title">
+      <div class="section-heading">
+        <div>
+          <h2 id="score-title">El último pitazo</h2>
+          <p>LaLiga · Jornada 28</p>
+        </div>
+        <a class="text-link" href="#partidos">Ver calendario →</a>
+      </div>
+      <article class="match-card" aria-label="Resultado: Real Madrid 2, Barcelona 1">
+        <div class="team">
+          <span class="crest" aria-hidden="true">⚪</span>
+          <span>Real Madrid<small>Local</small></span>
+        </div>
+        <div class="score">
+          <strong>2 — 1</strong>
+          <span>FINALIZADO</span>
+        </div>
+        <div class="team">
+          <span>Barcelona<small>Visitante</small></span>
+          <span class="crest" aria-hidden="true">🔵</span>
+        </div>
+      </article>
+    </section>
+
+    <div class="lower-grid">
+      <section class="section" id="partidos" aria-labelledby="fixtures-title">
+        <div class="panel">
+          <div class="panel-heading">
+            <h2 id="fixtures-title">Próximos partidos</h2>
+            <a class="text-link" href="#partidos">Ver todos</a>
+          </div>
+          <div class="fixture">
+            <time datetime="2026-12-05T16:00">Sáb · 16:00</time>
+            <div class="fixture-teams">Arsenal <span>vs</span> Liverpool</div>
+            <span class="league-tag">PREMIER</span>
+          </div>
+          <div class="fixture">
+            <time datetime="2026-12-05T18:30">Sáb · 18:30</time>
+            <div class="fixture-teams">Atlético <span>vs</span> Sevilla</div>
+            <span class="league-tag">LALIGA</span>
+          </div>
+          <div class="fixture">
+            <time datetime="2026-12-06T20:00">Dom · 20:00</time>
+            <div class="fixture-teams">Inter <span>vs</span> Milan</div>
+            <span class="league-tag">SERIE A</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="noticias" aria-labelledby="news-title">
+        <div class="panel">
+          <div class="panel-heading">
+            <h2 id="news-title">Al día en la cancha</h2>
+            <a class="text-link" href="#noticias">Más noticias</a>
+          </div>
+          <article class="news-card">
+            <span class="news-icon" aria-hidden="true">🏆</span>
+            <div>
+              <h3>La recta final de la temporada promete emociones</h3>
+              <p>Fútbol internacional · Hace 20 min</p>
+            </div>
+          </article>
+          <article class="news-card">
+            <span class="news-icon" aria-hidden="true">🎽</span>
+            <div>
+              <h3>Las jóvenes promesas que ya brillan en Europa</h3>
+              <p>Historias · Hace 1 hora</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Cancheros - Hecho para quienes viven el fútbol.</span>
+      <span>El juego nunca se detiene.</span>
+    </div>
+  </footer>
+</body>
+</html>
